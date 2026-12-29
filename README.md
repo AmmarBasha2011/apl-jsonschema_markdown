@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة jsonschema_markdown للغة APL
 
 مكتبة jsonschema_markdown للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `jsonschema_markdown`.
